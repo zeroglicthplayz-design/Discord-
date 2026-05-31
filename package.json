@@ -1,0 +1,17 @@
+{
+  "name": "discord-agency-bot",
+  "version": "1.0.0",
+  "description": "Dev Agency Discord Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["discord", "bot", "agency"],
+  "license": "MIT"
+}
